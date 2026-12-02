@@ -1,0 +1,14 @@
+variable,definition,mean,sd,min,max
+asset_index,First principal component of 11 binary asset-ownership indicators (mean 0; not rescaled),0.000,0.720,-1.198,1.423
+household_size,Number of household members,5.59,2.79,1,20
+head_education,Ordinal education category of household head (1 lowest to 6 highest),1.43,1.03,1,6
+female_head,1 if household head is female,0.118,0.322,0,1
+landholding_ha,Land owned or operated (hectares),0.61,1.50,0,50
+coping_capacity_index,Number of coping strategies used after climate shocks (0 if no shock),2.15,2.57,0,24
+zone_lowland_terai,Lowland/Terai physiographic zone,0.118,0.322,0,1
+zone_hills,Hills physiographic zone,0.194,0.395,0,1
+zone_high_hills,High Hills physiographic zone,0.295,0.456,0,1
+zone_mountains,Mountains physiographic zone,0.394,0.489,0,1
+country_nepal,Koshi basin (Nepal),0.286,0.452,0,1
+country_pakistan,Upper Indus basin (Pakistan),0.141,0.348,0,1
+country_india,Eastern Brahmaputra basin (India),0.327,0.469,0,1

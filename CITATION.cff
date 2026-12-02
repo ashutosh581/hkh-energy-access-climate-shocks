@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "hkh-energy-access-climate-shocks: cluster-cross-fitted DML for energy access and climate shocks"
+type: software
+authors:
+  - family-names: Dev
+    given-names: Ashutosh
+license: MIT
+repository-code: "https://github.com/ashutosh581/hkh-energy-access-climate-shocks"
+preferred-citation:
+  type: article
+  title: "Evaluating energy access as adaptive infrastructure: A double machine learning assessment of energy access, climate shocks, household welfare, and the asymmetric loss pattern in the Hindu Kush Himalaya"
+  authors:
+    - family-names: Dev
+      given-names: Ashutosh
+    - family-names: Brent
+      given-names: Alan
+    - family-names: Anderson
+      given-names: Timothy
+    - family-names: Thapa
+      given-names: Gokarna Bahadur
+  journal: "Energy Policy"
+  start: 115753
+  year: 2026
+  doi: "10.1016/j.enpol.2026.115753"

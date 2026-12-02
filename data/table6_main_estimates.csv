@@ -1,0 +1,6 @@
+model,estimator,district_fixed_effects,controls,beta1_eti,beta1_se,beta2_csi,beta2_se,beta3_eti_x_csi,beta3_se,wcb_p_beta1,wcb_p_beta3,eti_effect_at_mean_csi
+1,OLS,dummies,6 household,0.080,0.021,0.0038,0.0013,-0.00098,0.00037,,,0.050
+2,DML main effect (LASSO; 100 partitions),no,13,0.021,0.033,,,,,0.577,,
+3,DML interaction (LASSO; 100 partitions),no,13,0.087,0.049,0.0051,0.0025,-0.00175,0.00056,0.052,0.014,0.034
+4,DML main effect (LASSO; 100 partitions),within,10,0.047,0.016,,,,,0.006,,
+5,DML interaction (LASSO; 100 partitions) - preferred,within,10,0.083,0.019,0.0036,0.0013,-0.00097,0.00035,<0.001,0.025,0.054
